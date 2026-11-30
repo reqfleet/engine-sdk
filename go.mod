@@ -1,6 +1,6 @@
 module github.com/reqfleet/engine-sdk
 
-go 1.26.10
+go 1.26.11
 
 require (
 	github.com/hpcloud/tail v1.0.0
