@@ -3,7 +3,7 @@ module example.com/reqfleet/preparing-adapter
 go 1.26.11
 
 require (
-	github.com/reqfleet/engine-sdk v0.1.1
+	github.com/reqfleet/engine-sdk v0.6.0
 	github.com/stretchr/testify v1.11.1
 )
 

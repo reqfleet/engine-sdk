@@ -1,13 +1,13 @@
 module github.com/reqfleet/engine-sdk
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/hpcloud/tail v1.0.0
 	github.com/prometheus/client_golang v1.23.2
 	github.com/prometheus/client_model v0.6.2
 	github.com/prometheus/common v0.67.5
-	github.com/reqfleet/lib v0.0.0-20261124225224-f72e6b029642
+	github.com/reqfleet/lib v0.0.0-20261208225621-66e1df95c12a
 	github.com/sirupsen/logrus v1.8.1
 	github.com/stretchr/testify v1.11.1
 )
